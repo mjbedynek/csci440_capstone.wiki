@@ -1,4 +1,5 @@
-Welcome to the csci440_capstone wiki!
+I think this wiki would be a good place to keep track of what we have done each week. I included an example of what we could do to keep documentation. 
+-William
 
 ***
 Week 2: 9/1/19-9/7/19
@@ -35,8 +36,4 @@ Week 4: 9/15/19-9/21/19
 9/18/19 - Hosting sites were discussed and possilbe schema creation sql file work for the database. 
 
 ***
-9/19/19
-I think this wiki would be a good place to keep track of what we have done each week. I included an example of what we could do to keep documentation. 
--William
 
-***
